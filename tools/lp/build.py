@@ -91,8 +91,20 @@ def btn_wa(texto, label, cls="btn-wa"):
             f'onclick="return gtag_report_conversion();">'
             f'<svg class="ico-wa" width="19" height="19" fill="currentColor" aria-hidden="true"><use href="#ico-whatsapp"></use></svg>{label}</a>')
 
+URGENCIA = {
+ 'advogado-divorcio-brasilia': 'Quanto antes organizar a partilha e a guarda, menor o desgaste e o risco de decidir no susto.',
+ 'advogado-inventario-brasilia': 'O inventário tem prazo: passados 60 dias, incide multa sobre o ITCMD. Dá para resolver, mas o custo sobe.',
+ 'advogado-guarda-brasilia': 'Em guarda e convivência, cada semana sem definição vira conflito. Em caso urgente, cabe medida liminar.',
+ 'advogado-pensao-alimenticia-brasilia': 'Pensão atrasada tem rito próprio e cobrança rápida. Quanto antes começar, antes o valor entra.',
+ 'advogado-transito-brasilia': 'O prazo para recorrer corre a partir da notificação. Perdido o prazo, a via administrativa se fecha.',
+ 'advogado-direito-medico-brasilia': 'Negativa de cobertura urgente pode ser revertida rápido, às vezes em caráter liminar.',
+ 'advogado-direito-consumidor-brasilia': 'O prazo para reclamar corre da compra ou do defeito. Quanto antes agir, mais prova você tem.',
+ 'advogado-contratos-brasilia': 'Revisar antes de assinar custa menos que discutir depois, e cobrança tem prazo de prescrição.',
+}
+
 def page(a):
     url = f"{BASE}/{a['slug']}/"
+    urg = URGENCIA.get(a['slug'], '')
     sits = "".join(f'<div class="sit"><h3>{t}</h3><p>{d}</p></div>' for t, d in a["situacoes"])
     objs = "".join(f'<div class="faq-item"><button class="faq-q">{q} <span class="plus">+</span></button><div class="faq-a"><p>{r}</p></div></div>' for q, r in a["objecoes"])
     faqs = "".join(f'<div class="faq-item"><button class="faq-q">{q} <span class="plus">+</span></button><div class="faq-a"><p>{r}</p></div></div>' for q, r in a["faq"])
@@ -158,6 +170,7 @@ def page(a):
     <p class="eyebrow mono">{a['kicker']}</p>
     <h1>{a['h1']}, <em>{a['h1_em']}</em></h1>
     <p class="lp-lead">{a['lead']}</p>
+    <p class="lp-urg" style="margin:16px 0 0;padding:12px 16px;border-left:3px solid #C9A96E;background:rgba(201,169,110,.10);border-radius:8px;font-size:1rem;line-height:1.45">{urg}</p>
     <a class="hero-prova" href="https://maps.google.com/maps?cid=1482512693113634362" target="_blank" rel="noopener" data-evt="perfil-google">
       <span class="estrelas" aria-hidden="true">{STAR*5}</span>
       <span><b>5,0</b> · 71 avaliações no Google</span>
@@ -172,6 +185,16 @@ def page(a):
   </div>
 </section>
 
+<!-- TIRA-DUVIDA RAPIDO -->
+<section class="lp-objs"><div class="lp-wrap">
+  <h2>Tira-dúvida rápido, sem compromisso</h2>
+  <div class="faq-grid">{objs}</div>
+  <div class="lp-cta-mid">
+    <p>É mais rápido perguntar direto. Mande a sua dúvida agora no WhatsApp e tenha resposta em até 1 hora no horário comercial.</p>
+    {btn_wa(a['wa'], 'Tirar minha dúvida no WhatsApp')}
+  </div>
+</div></section>
+
 <!-- SITUACOES -->
 <section class="lp-sits"><div class="lp-wrap">
   <h2>{a['situacoes_tit']}</h2>
@@ -180,12 +203,6 @@ def page(a):
     <p>Não sabe em qual dessas situações o seu caso se encaixa? A gente ajuda a identificar.</p>
     {btn_wa('Olá, não sei em qual situação o meu caso se encaixa, pode me ajudar?', 'Contar minha situação')}
   </div>
-</div></section>
-
-<!-- OBJECOES -->
-<section class="lp-objs"><div class="lp-wrap">
-  <h2>As dúvidas que mais travam o primeiro contato</h2>
-  <div class="faq-grid">{objs}</div>
 </div></section>
 
 <!-- COMO FUNCIONA -->
@@ -267,7 +284,7 @@ def page(a):
 <footer class="lp-footer">
   <div class="lp-wrap">
     <img src="../images/logo-white.png" alt="Pimentel e Castello Branco Advogados Associados" class="logo-img footer-logo-img">
-    <p>Pimentel e Castello Branco Advogados Associados · Brasília/DF<br>Direito de Família e Sucessões · <a href="../index.html">Página inicial</a> · <a href="../blog/">Blog</a></p>
+    <p>Pimentel e Castello Branco Advogados Associados · Brasília/DF</p>
     <p class="oab-note">Em conformidade com o Código de Ética e Disciplina da OAB, este conteúdo tem caráter meramente informativo, não constituindo oferta, promessa de resultado ou captação de clientela.</p>
   </div>
 </footer>
