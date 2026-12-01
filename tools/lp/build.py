@@ -113,7 +113,7 @@ def page(a):
        "description":a["description"],"url":url,"telephone":"+5561991193026",
        "areaServed":{"@type":"City","name":"Brasília"},
        "parentOrganization":{"@type":"Organization","name":"Pimentel e Castello Branco Advogados Associados","url":BASE+"/"},
-       "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"71"}},
+       "aggregateRating":{"@type":"AggregateRating","ratingValue":"5.0","reviewCount":"84"}},
       {"@type":"BreadcrumbList","itemListElement":[
         {"@type":"ListItem","position":1,"name":"Início","item":BASE+"/"},
         {"@type":"ListItem","position":2,"name":a["nome"],"item":url}]},
@@ -173,7 +173,7 @@ def page(a):
     <p class="lp-urg" style="margin:16px 0 0;padding:12px 16px;border-left:3px solid #C9A96E;background:rgba(201,169,110,.10);border-radius:8px;font-size:1rem;line-height:1.45">{urg}</p>
     <a class="hero-prova" href="https://maps.google.com/maps?cid=1482512693113634362" target="_blank" rel="noopener" data-evt="perfil-google">
       <span class="estrelas" aria-hidden="true">{STAR*5}</span>
-      <span><b>5,0</b> · 71 avaliações no Google</span>
+      <span><b data-reviews-rating>5,0</b> · <span data-reviews-total>84</span> avaliações no Google</span>
     </a>
     <div class="lp-acts">
       {btn_wa(a['wa'], 'Falar com um advogado agora')}
@@ -302,6 +302,7 @@ def page(a):
 
 <script src="../js/radar.js" defer></script>
 <script src="../js/script.js" defer></script>
+<script src="../js/reviews.js" defer></script>
 </body>
 </html>"""
 
