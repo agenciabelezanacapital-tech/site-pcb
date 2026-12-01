@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 50 | Desconto em folha e bloqueio de conta na cobrança da pensão | desconto em folha pensão alimentícia | Pensão alimentícia |
 | 51 | Pensão entre ex-cônjuges: quando ela é devida e por quanto tempo | pensão para ex-esposa | Pensão alimentícia |
 | 52 | Acordo de pensão feito por fora tem valor? | acordo de pensão sem advogado | Pensão alimentícia |
 | 53 | Pensão e nascimento de outro filho: o que muda no valor | novo filho reduz pensão | Pensão alimentícia |
@@ -116,3 +115,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-11-27 · Exoneração de pensão: como pedir o fim da obrigação
 - 2026-11-28 · Pensão alimentícia quando quem paga é autônomo ou informal
 - 2026-11-30 · Alimentos gravídicos: pensão durante a gravidez
+- 2026-12-01 · Desconto em folha e bloqueio de conta na cobrança da pensão
