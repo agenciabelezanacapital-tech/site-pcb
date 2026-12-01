@@ -1,9 +1,9 @@
 // Função serverless: avaliações do Google do PCB em tempo real.
-// Lê nota e total do perfil no Google (Places Details) usando a chave
-// guardada na variável de ambiente GOOGLE_PLACES_API_KEY da Vercel.
-// A chave nunca fica escrita aqui nem aparece no site: a chamada ao Google
-// acontece no servidor. Se a chave não estiver configurada ou o Google
-// falhar, devolve ok:false e o site usa o número salvo em /data/reviews.json.
+// Usa a Places API (New) para ler nota e total do perfil no Google, com a
+// chave guardada na variável de ambiente GOOGLE_PLACES_API_KEY da Vercel.
+// A chave nunca aparece no site: a chamada ao Google acontece no servidor.
+// Se a chave não estiver configurada ou o Google falhar, devolve ok:false
+// e o site usa o número salvo em /data/reviews.json.
 
 const PLACE_ID = 'ChIJe8d9Ss4zWpMROr4LkHDxkhQ'; // PCB Advogados Associados
 
@@ -19,19 +19,21 @@ module.exports = async function handler(req, res) {
 
   try {
     const url =
-      'https://maps.googleapis.com/maps/api/place/details/json' +
-      '?place_id=' + PLACE_ID +
-      '&fields=rating,user_ratings_total' +
-      '&language=pt-BR' +
-      '&key=' + key;
-    const r = await fetch(url, { redirect: 'follow' });
+      'https://places.googleapis.com/v1/places/' + PLACE_ID + '?languageCode=pt-BR';
+    const r = await fetch(url, {
+      headers: {
+        'X-Goog-Api-Key': key,
+        'X-Goog-FieldMask': 'rating,userRatingCount',
+      },
+    });
     const d = await r.json();
-    if (d.status !== 'OK' || !d.result) {
-      res.status(200).send(JSON.stringify({ ok: false, reason: d.status || 'erro' }));
+    if (!r.ok || d.userRatingCount == null) {
+      const reason = (d && d.error && (d.error.status || d.error.message)) || 'erro';
+      res.status(200).send(JSON.stringify({ ok: false, reason: reason }));
       return;
     }
-    const total = d.result.user_ratings_total;
-    const ratingNum = d.result.rating;
+    const total = d.userRatingCount;
+    const ratingNum = d.rating;
     const rating =
       typeof ratingNum === 'number' ? ratingNum.toFixed(1).replace('.', ',') : null;
     res.status(200).send(JSON.stringify({ ok: true, total: total, rating: rating }));
