@@ -28,8 +28,9 @@ module.exports = async function handler(req, res) {
     });
     const d = await r.json();
     if (!r.ok || d.userRatingCount == null) {
-      const reason = (d && d.error && (d.error.status || d.error.message)) || 'erro';
-      res.status(200).send(JSON.stringify({ ok: false, reason: reason }));
+      const reason = (d && d.error && d.error.status) || 'erro';
+      const detail = (d && d.error && d.error.message) || null;
+      res.status(200).send(JSON.stringify({ ok: false, reason: reason, detail: detail }));
       return;
     }
     const total = d.userRatingCount;
