@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 54 | Prescrição da pensão atrasada: até quando dá para cobrar | prazo para cobrar pensão atrasada | Pensão alimentícia |
 | 55 | Inventário em cartório precisa de advogado? | inventário em cartório precisa de advogado | Inventário e herança |
 | 56 | Todo divórcio precisa de advogado? | divórcio precisa de advogado | Divórcio e partilha |
 | 57 | Procuração no inventário extrajudicial: como o herdeiro se faz representar | procuração para inventário extrajudicial | Inventário e herança |
@@ -116,3 +115,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-02 · Pensão entre ex-cônjuges: quando ela é devida e por quanto tempo
 - 2026-12-03 · Acordo de pensão feito por fora tem valor?
 - 2026-12-04 · Pensão e nascimento de outro filho: o que muda no valor
+- 2026-12-05 · Prescrição da pensão atrasada: até quando dá para cobrar
