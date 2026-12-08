@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 56 | Todo divórcio precisa de advogado? | divórcio precisa de advogado | Divórcio e partilha |
 | 57 | Procuração no inventário extrajudicial: como o herdeiro se faz representar | procuração para inventário extrajudicial | Inventário e herança |
 | 58 | Documentos para pedir pensão alimentícia | documentos para pedir pensão alimentícia | Pensão alimentícia |
 | 59 | Como funciona a audiência de pensão alimentícia | audiência de pensão alimentícia | Pensão alimentícia |
@@ -25,6 +24,16 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 | 62 | Justiça gratuita em ações de família: quem tem direito e como pedir | justiça gratuita pensão alimentícia | Pensão alimentícia |
 | 63 | Inventário judicial passo a passo: as etapas do processo | inventário judicial passo a passo | Inventário e herança |
 | 64 | Como acompanhar o processo de pensão pela internet | consulta processo de pensão alimentícia | Pensão alimentícia |
+| 65 | Qual advogado cuida de inventário e herança | qual advogado cuida de inventário | Inventário e herança |
+| 66 | Que tipo de advogado cuida de pensão alimentícia | que tipo de advogado cuida de pensão alimentícia | Pensão alimentícia |
+| 67 | Procuração no divórcio em cartório: quando um dos cônjuges não pode comparecer | procuração para divórcio extrajudicial | Divórcio e partilha |
+| 68 | Divórcio litigioso passo a passo: o que acontece em cada fase | divórcio litigioso como funciona | Divórcio e partilha |
+| 69 | Renúncia à herança: como funciona e o que ela muda | renúncia de herança | Inventário e herança |
+| 70 | Cessão de direitos hereditários: vender a parte da herança antes do fim do inventário | cessão de direitos hereditários | Inventário e herança |
+| 71 | Inventariante: quem pode ser e quais são as responsabilidades | quem pode ser inventariante | Inventário e herança |
+| 72 | Abandono do lar: quem sai de casa perde direitos? | abandono de lar perde direitos | Divórcio e partilha |
+| 73 | O filho pode escolher com quem quer morar? | filho pode escolher com quem morar | Guarda e convivência |
+| 74 | Pensão paga pelos avós: quando a obrigação passa para a família | pensão alimentícia avós | Pensão alimentícia |
 
 ## Regras editoriais
 
@@ -116,3 +125,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-04 · Pensão e nascimento de outro filho: o que muda no valor
 - 2026-12-05 · Prescrição da pensão atrasada: até quando dá para cobrar
 - 2026-12-07 · Inventário em cartório precisa de advogado?
+- 2026-12-08 · Todo divórcio precisa de advogado?
