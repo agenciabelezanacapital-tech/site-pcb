@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>PCB · Resultados Novembro e Dezembro</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Outfit:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0C1B2A;--surf:#122a3f;--surf2:#173049;--line:#24445f;--gold:#C9A96E;--gold2:#E2CA93;--ink:#e9eef3;--mut:#9fb3c4;--bad:#d98a7a;--good:#8fb98f;}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--ink);font-family:'Outfit',sans-serif;line-height:1.5;-webkit-font-smoothing:antialiased}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+.mono{font-family:'IBM Plex Mono',monospace;letter-spacing:.08em;text-transform:uppercase;font-size:.72rem;color:var(--gold)}
+h1,h2,h3{font-family:'Cormorant Garamond',serif;font-weight:600;line-height:1.1}
+header{padding:52px 0 34px;border-bottom:1px solid var(--line);text-align:center}
+.brand{font-family:'Cormorant Garamond',serif;font-size:1.15rem;letter-spacing:.14em;color:var(--gold);text-transform:uppercase;margin-bottom:18px}
+.brand small{display:block;font-size:.6rem;letter-spacing:.3em;color:var(--mut);margin-top:3px}
+header h1{font-size:2.6rem;margin:4px 0}
+header .sub{color:var(--mut);font-size:1.05rem;font-family:'Cormorant Garamond',serif;font-style:italic}
+header .meta{margin-top:14px;font-size:.74rem;color:var(--mut);font-family:'IBM Plex Mono',monospace}
+section{padding:40px 0;border-bottom:1px solid rgba(36,68,95,.5)}
+section>.wrap>.mono{margin-bottom:6px}
+.h2{font-size:1.8rem;margin-bottom:4px}
+.lead{color:var(--mut);margin-bottom:22px;max-width:70ch}
+.kpis{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.kpis.two{grid-template-columns:repeat(2,1fr)}
+.kpis.three{grid-template-columns:repeat(3,1fr)}
+.kpi{background:var(--surf);border:1px solid var(--line);border-radius:12px;padding:20px}
+.kpi .v{font-family:'Cormorant Garamond',serif;font-size:2.1rem;color:var(--gold2);line-height:1}
+.kpi .v.good{color:var(--good)}
+.kpi .l{font-size:.78rem;color:var(--mut);margin-top:8px}
+.kpi .s{font-size:.72rem;color:var(--mut);margin-top:6px;font-family:'IBM Plex Mono',monospace}
+table{width:100%;border-collapse:collapse;font-size:.92rem;margin-top:14px}
+th,td{text-align:left;padding:11px 12px;border-bottom:1px solid rgba(36,68,95,.6)}
+th{font-family:'IBM Plex Mono',monospace;font-size:.68rem;text-transform:uppercase;letter-spacing:.06em;color:var(--gold);font-weight:500}
+td.n,th.n{text-align:right;font-variant-numeric:tabular-nums}
+tr:last-child td{border-bottom:none}
+.note{margin-top:16px;font-size:.86rem;color:var(--mut);border-left:3px solid var(--gold);padding:8px 0 8px 14px;background:rgba(201,169,110,.06);border-radius:0 8px 8px 0}
+.note b{color:var(--gold)}
+.note.warn{border-left-color:var(--bad);background:rgba(217,138,122,.08)}
+.note.warn b{color:var(--bad)}
+/* gmn bars */
+.bars{margin-top:18px;display:flex;flex-direction:column;gap:12px}
+.bar{display:grid;grid-template-columns:120px 1fr 54px;align-items:center;gap:12px}
+.bar .m{font-size:.84rem;color:var(--mut)}
+.bar .track{height:22px;background:rgba(36,68,95,.5);border-radius:6px;overflow:hidden}
+.bar .fill{height:100%;background:linear-gradient(90deg,var(--gold),var(--gold2));border-radius:6px}
+.bar .vv{font-family:'Cormorant Garamond',serif;font-size:1.3rem;color:var(--gold2);text-align:right}
+/* feito */
+.feito{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:4px}
+.fcard{background:var(--surf);border:1px solid var(--line);border-radius:10px;padding:16px 18px;display:flex;gap:12px}
+.fcard .ic{color:var(--good);font-family:'IBM Plex Mono',monospace;flex-shrink:0}
+.fcard .tt{font-size:.92rem}
+.fcard .tt b{color:var(--gold2);font-weight:500}
+.sug{background:linear-gradient(160deg,rgba(201,169,110,.10),rgba(18,42,63,.5));border:1px solid var(--line);border-radius:12px;padding:22px;margin-top:4px}
+.sug h3{font-size:1.25rem;color:var(--gold2);margin-bottom:6px}
+.sug p{font-size:.92rem;color:var(--ink)}
+footer{padding:30px 0 52px;text-align:center;color:var(--mut);font-size:.76rem;font-family:'IBM Plex Mono',monospace}
+footer .b{font-family:'Cormorant Garamond',serif;letter-spacing:.14em;color:var(--gold);font-size:.95rem;text-transform:uppercase;margin-bottom:6px}
+@media(max-width:760px){
+ .kpis,.kpis.three{grid-template-columns:repeat(2,1fr)}
+ .feito{grid-template-columns:1fr}
+ header h1{font-size:2rem}
+ .tbl-scroll{overflow-x:auto}
+ .bar{grid-template-columns:84px 1fr 40px;gap:8px}
+ .bar .m{font-size:.76rem}
+ .bar .vv{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap">
+    <div class="brand">Pimentel e Castello Branco<small>Advogados Associados</small></div>
+    <h1>Resultados Novembro e Dezembro</h1>
+    <div class="sub">Google Meu Negócio, Google Ads e movimento no site</div>
+    <div class="meta">ATÉ 08/12/2026 · ACOMPANHAMENTO BNC</div>
+  </div>
+</header>
+
+<!-- GMN -->
+<section>
+  <div class="wrap">
+    <div class="mono">Google Meu Negócio · o que mais ranqueia o escritório</div>
+    <h2 class="h2">Crescimento no Google</h2>
+    <p class="lead">O perfil no Google é o que coloca o escritório na frente de quem procura advogado na região. Ele vem crescendo todo mês, com nota máxima.</p>
+    <div class="kpis three">
+      <div class="kpi"><div class="v good">84</div><div class="l">Avaliações no Google</div><div class="s">eram 71 em novembro</div></div>
+      <div class="kpi"><div class="v good">5,0</div><div class="l">Nota média</div><div class="s">todas as estrelas</div></div>
+      <div class="kpi"><div class="v good">+32</div><div class="l">Novas em 3 meses</div><div class="s">out a dez</div></div>
+    </div>
+    <div class="bars">
+      <div class="bar"><div class="m">Outubro</div><div class="track"><div class="fill" style="width:100%"></div></div><div class="vv">16</div></div>
+      <div class="bar"><div class="m">Novembro</div><div class="track"><div class="fill" style="width:75%"></div></div><div class="vv">12</div></div>
+      <div class="bar"><div class="m">Dezembro<br><span style="font-size:.7rem">até dia 8</span></div><div class="track"><div class="fill" style="width:25%"></div></div><div class="vv">4</div></div>
+    </div>
+    <div class="note"><b>Leitura:</b> dezembro já tem 4 avaliações novas em 8 dias, no mesmo ritmo dos meses anteriores. É o motor que mantém o escritório bem posicionado quando alguém pesquisa no Google.</div>
+  </div>
+</section>
+
+<!-- GOOGLE ADS -->
+<section>
+  <div class="wrap">
+    <div class="mono">Google Ads · investido e contatos</div>
+    <h2 class="h2">Os anúncios</h2>
+    <p class="lead">Quanto foi investido e quantas pessoas entraram em contato pelo anúncio (WhatsApp, ligação e formulário).</p>
+    <div class="tbl-scroll">
+    <table>
+      <thead><tr><th>Mês</th><th class="n">Investido</th><th class="n">Cliques</th><th class="n">Contatos</th><th class="n">Custo / contato</th></tr></thead>
+      <tbody>
+        <tr><td>Novembro (mês cheio)</td><td class="n">R$ 1.082,82</td><td class="n">88</td><td class="n">9</td><td class="n">R$ 120</td></tr>
+        <tr><td>Dezembro (1 a 8)</td><td class="n">R$ 247,36</td><td class="n">28</td><td class="n">1</td><td class="n">R$ 247</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="note warn"><b>Ponto de atenção:</b> dezembro começou mais devagar em contato. A campanha de trânsito está trazendo visita (22 cliques no mês), mas ainda sem contato. Parte é sazonal (fim de ano esfria família), parte é ajuste fino que estamos fazendo na frente de trânsito pra transformar clique em contato.</div>
+  </div>
+</section>
+
+<!-- RADAR SITE -->
+<section>
+  <div class="wrap">
+    <div class="mono">Radar do site · movimento</div>
+    <h2 class="h2">O site</h2>
+    <p class="lead">Quanta gente passou pelo site e quantas clicaram pra falar no WhatsApp. O Radar marca tudo em tempo real.</p>
+    <div class="kpis">
+      <div class="kpi"><div class="v">727</div><div class="l">Visitas (últimos 30 dias)</div></div>
+      <div class="kpi"><div class="v">783</div><div class="l">Páginas vistas (30 dias)</div></div>
+      <div class="kpi"><div class="v">11</div><div class="l">Cliques no WhatsApp (30 dias)</div></div>
+      <div class="kpi"><div class="v">123</div><div class="l">Visitas (últimos 7 dias)</div></div>
+    </div>
+    <div class="note"><b>Leitura:</b> o site segue recebendo acesso todo dia, a maioria pelo computador. Nos últimos 7 dias o clique no WhatsApp caiu, o que acompanha o ritmo mais devagar de dezembro. É o número que a gente vai puxar pra cima com os ajustes abaixo.</div>
+  </div>
+</section>
+
+<!-- O QUE ESTA SENDO FEITO -->
+<section>
+  <div class="wrap">
+    <div class="mono">O que está sendo feito</div>
+    <h2 class="h2">Ajustes em andamento</h2>
+    <p class="lead">O que mexemos nas últimas semanas pra trazer contato mais qualificado e aproveitar melhor a verba.</p>
+    <div class="feito">
+      <div class="fcard"><div class="ic">01</div><div class="tt"><b>Verba reorganizada.</b> 60% em multas e trânsito, como combinado, e o restante em família.</div></div>
+      <div class="fcard"><div class="ic">02</div><div class="tt"><b>Foco por região.</b> Anúncios de família direcionados pras regiões do DF com mais chance de fechar.</div></div>
+      <div class="fcard"><div class="ic">03</div><div class="tt"><b>Página por área.</b> Cada anúncio leva pra página da causa (divórcio abre divórcio, inventário abre inventário).</div></div>
+      <div class="fcard"><div class="ic">04</div><div class="tt"><b>Corte de curioso.</b> Bloqueamos buscas de quem só tira dúvida ou procura parceria.</div></div>
+      <div class="fcard"><div class="ic">05</div><div class="tt"><b>Avaliações ao vivo.</b> O site mostra o número de avaliações do Google atualizado sozinho.</div></div>
+      <div class="fcard"><div class="ic">06</div><div class="tt"><b>Rotina de avaliações.</b> Trabalho constante no perfil do Google, que mantém o crescimento acima.</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONVERSA -->
+<section>
+  <div class="wrap">
+    <div class="mono">Pra conversar hoje</div>
+    <h2 class="h2">Próximos passos</h2>
+    <div class="sug">
+      <h3>Dezembro: transformar visita em contato</h3>
+      <p>O trânsito já traz gente ao site. O foco das próximas semanas é fazer essa visita virar conversa no WhatsApp, ajustando o texto e a página. Também vale conversar se faz sentido testar anúncio no Instagram (começando pequeno, só pra quem já visitou o site), mantendo o Google como base, que é onde a intenção de contratar está.</p>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div class="b">Beleza na Capital</div>
+    Acompanhamento de resultados · PCB Advogados Associados · Até 08/12/2026
+  </div>
+</footer>
+
+</body>
+</html>
