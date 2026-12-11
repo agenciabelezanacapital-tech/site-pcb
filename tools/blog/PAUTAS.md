@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 59 | Como funciona a audiência de pensão alimentícia | audiência de pensão alimentícia | Pensão alimentícia |
 | 60 | O pai pode pedir pensão para o filho? | pai pode pedir pensão para filho | Pensão alimentícia |
 | 61 | Como entrar na Justiça pedindo pensão para o filho | como entrar com pedido de pensão alimentícia | Pensão alimentícia |
 | 62 | Justiça gratuita em ações de família: quem tem direito e como pedir | justiça gratuita pensão alimentícia | Pensão alimentícia |
@@ -126,3 +125,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-08 · Todo divórcio precisa de advogado?
 - 2026-12-09 · Procuração no inventário extrajudicial: como o herdeiro se faz representar
 - 2026-12-10 · Documentos para pedir pensão alimentícia
+- 2026-12-11 · Como funciona a audiência de pensão alimentícia
