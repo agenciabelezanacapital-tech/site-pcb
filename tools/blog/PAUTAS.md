@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 65 | Qual advogado cuida de inventário e herança | qual advogado cuida de inventário | Inventário e herança |
 | 66 | Que tipo de advogado cuida de pensão alimentícia | que tipo de advogado cuida de pensão alimentícia | Pensão alimentícia |
 | 67 | Procuração no divórcio em cartório: quando um dos cônjuges não pode comparecer | procuração para divórcio extrajudicial | Divórcio e partilha |
 | 68 | Divórcio litigioso passo a passo: o que acontece em cada fase | divórcio litigioso como funciona | Divórcio e partilha |
@@ -126,3 +125,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-15 · Justiça gratuita em ações de família: quem tem direito e como pedir
 - 2026-12-16 · Inventário judicial passo a passo: as etapas do processo
 - 2026-12-17 · Como acompanhar o processo de pensão pela internet
+- 2026-12-18 · Qual advogado cuida de inventário e herança
