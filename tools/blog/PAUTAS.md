@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 66 | Que tipo de advogado cuida de pensão alimentícia | que tipo de advogado cuida de pensão alimentícia | Pensão alimentícia |
 | 67 | Procuração no divórcio em cartório: quando um dos cônjuges não pode comparecer | procuração para divórcio extrajudicial | Divórcio e partilha |
 | 68 | Divórcio litigioso passo a passo: o que acontece em cada fase | divórcio litigioso como funciona | Divórcio e partilha |
 | 69 | Renúncia à herança: como funciona e o que ela muda | renúncia de herança | Inventário e herança |
@@ -25,6 +24,16 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 | 72 | Abandono do lar: quem sai de casa perde direitos? | abandono de lar perde direitos | Divórcio e partilha |
 | 73 | O filho pode escolher com quem quer morar? | filho pode escolher com quem morar | Guarda e convivência |
 | 74 | Pensão paga pelos avós: quando a obrigação passa para a família | pensão alimentícia avós | Pensão alimentícia |
+| 75 | O que faz um advogado de família e quando procurar um | advogado de família | Divórcio e partilha |
+| 76 | Inventário negativo: quando fazer mesmo sem bens a partilhar | inventário negativo | Inventário e herança |
+| 77 | Imóvel sem escritura no inventário: como regularizar a herança | imóvel sem escritura inventário | Inventário e herança |
+| 78 | Desempregado precisa continuar pagando pensão? | desempregado tem que pagar pensão | Pensão alimentícia |
+| 79 | Divórcio com filhos menores pode ser feito em cartório? | divórcio em cartório com filhos menores | Divórcio e partilha |
+| 80 | Partilha de bens depois do divórcio: é possível dividir mais tarde? | partilha de bens após divórcio | Divórcio e partilha |
+| 81 | Guarda alternada: o que é e por que é diferente da compartilhada | guarda alternada | Guarda e convivência |
+| 82 | Na guarda compartilhada, quem paga a pensão? | guarda compartilhada paga pensão | Pensão alimentícia |
+| 83 | Herdeiro que mora no imóvel da herança deve aluguel aos outros? | herdeiro morando no imóvel aluguel | Inventário e herança |
+| 84 | Plano de parentalidade: como organizar a rotina dos filhos após a separação | plano de parentalidade | Guarda e convivência |
 
 ## Regras editoriais
 
@@ -126,3 +135,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-16 · Inventário judicial passo a passo: as etapas do processo
 - 2026-12-17 · Como acompanhar o processo de pensão pela internet
 - 2026-12-18 · Qual advogado cuida de inventário e herança
+- 2026-12-19 · Que tipo de advogado cuida de pensão alimentícia
