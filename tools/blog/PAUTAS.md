@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 67 | Procuração no divórcio em cartório: quando um dos cônjuges não pode comparecer | procuração para divórcio extrajudicial | Divórcio e partilha |
 | 68 | Divórcio litigioso passo a passo: o que acontece em cada fase | divórcio litigioso como funciona | Divórcio e partilha |
 | 69 | Renúncia à herança: como funciona e o que ela muda | renúncia de herança | Inventário e herança |
 | 70 | Cessão de direitos hereditários: vender a parte da herança antes do fim do inventário | cessão de direitos hereditários | Inventário e herança |
@@ -136,3 +135,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-17 · Como acompanhar o processo de pensão pela internet
 - 2026-12-18 · Qual advogado cuida de inventário e herança
 - 2026-12-19 · Que tipo de advogado cuida de pensão alimentícia
+- 2026-12-21 · Procuração no divórcio em cartório: quando um dos cônjuges não pode comparecer
