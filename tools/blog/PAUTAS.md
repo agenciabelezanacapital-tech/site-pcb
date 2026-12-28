@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 72 | Abandono do lar: quem sai de casa perde direitos? | abandono de lar perde direitos | Divórcio e partilha |
 | 73 | O filho pode escolher com quem quer morar? | filho pode escolher com quem morar | Guarda e convivência |
 | 74 | Pensão paga pelos avós: quando a obrigação passa para a família | pensão alimentícia avós | Pensão alimentícia |
 | 75 | O que faz um advogado de família e quando procurar um | advogado de família | Divórcio e partilha |
@@ -136,3 +135,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-23 · Renúncia à herança: como funciona e o que ela muda
 - 2026-12-24 · Cessão de direitos hereditários: vender a parte da herança antes do fim do inventário
 - 2026-12-25 · Inventariante: quem pode ser e quais são as responsabilidades
+- 2026-12-28 · Abandono do lar: quem sai de casa perde direitos?
