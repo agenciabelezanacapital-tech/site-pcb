@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 74 | Pensão paga pelos avós: quando a obrigação passa para a família | pensão alimentícia avós | Pensão alimentícia |
 | 75 | O que faz um advogado de família e quando procurar um | advogado de família | Divórcio e partilha |
 | 76 | Inventário negativo: quando fazer mesmo sem bens a partilhar | inventário negativo | Inventário e herança |
 | 77 | Imóvel sem escritura no inventário: como regularizar a herança | imóvel sem escritura inventário | Inventário e herança |
@@ -136,3 +135,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-25 · Inventariante: quem pode ser e quais são as responsabilidades
 - 2026-12-28 · Abandono do lar: quem sai de casa perde direitos?
 - 2026-12-29 · O filho pode escolher com quem quer morar?
+- 2026-12-30 · Pensão paga pelos avós: quando a obrigação passa para a família
