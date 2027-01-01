@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 76 | Inventário negativo: quando fazer mesmo sem bens a partilhar | inventário negativo | Inventário e herança |
 | 77 | Imóvel sem escritura no inventário: como regularizar a herança | imóvel sem escritura inventário | Inventário e herança |
 | 78 | Desempregado precisa continuar pagando pensão? | desempregado tem que pagar pensão | Pensão alimentícia |
 | 79 | Divórcio com filhos menores pode ser feito em cartório? | divórcio em cartório com filhos menores | Divórcio e partilha |
@@ -25,6 +24,16 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 | 82 | Na guarda compartilhada, quem paga a pensão? | guarda compartilhada paga pensão | Pensão alimentícia |
 | 83 | Herdeiro que mora no imóvel da herança deve aluguel aos outros? | herdeiro morando no imóvel aluguel | Inventário e herança |
 | 84 | Plano de parentalidade: como organizar a rotina dos filhos após a separação | plano de parentalidade | Guarda e convivência |
+| 85 | Quanto tempo demora um divórcio na Justiça e o que atrasa o processo | quanto tempo demora um divórcio | Divórcio e partilha |
+| 86 | Décimo terceiro, férias e rescisão entram na pensão alimentícia? | pensão alimentícia décimo terceiro | Pensão alimentícia |
+| 87 | Direito real de habitação: o viúvo pode continuar morando no imóvel da família? | direito real de habitação | Inventário e herança |
+| 88 | Quem recebe a pensão do filho casou de novo: o valor muda? | pensão alimentícia novo casamento da mãe | Pensão alimentícia |
+| 89 | Paternidade socioafetiva: quando o padrasto passa a ser pai no registro | paternidade socioafetiva | Guarda e convivência |
+| 90 | Netos podem herdar no lugar do pai falecido? Entenda o direito de representação | direito de representação herança netos | Inventário e herança |
+| 91 | Separação de corpos: o que é e quando pedir antes do divórcio | separação de corpos | Divórcio e partilha |
+| 92 | Abandono afetivo: o que acontece quando o pai ou a mãe não convive com o filho | abandono afetivo | Guarda e convivência |
+| 93 | Deserdação e indignidade: quando um herdeiro pode perder a herança | deserdação de herdeiro | Inventário e herança |
+| 94 | Advogado pode fazer o próprio divórcio? | advogado pode fazer o próprio divórcio | Divórcio e partilha |
 
 ## Regras editoriais
 
@@ -136,3 +145,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-29 · O filho pode escolher com quem quer morar?
 - 2026-12-30 · Pensão paga pelos avós: quando a obrigação passa para a família
 - 2026-12-31 · O que faz um advogado de família e quando procurar um
+- 2027-01-01 · Inventário negativo: quando fazer mesmo sem bens a partilhar
