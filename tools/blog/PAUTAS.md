@@ -16,7 +16,6 @@ Ritmo: **um artigo por dia**, na ordem abaixo. Ao publicar, mover a linha para
 
 | # | Título | Palavra-chave alvo | Área |
 |---|---|---|---|
-| 77 | Imóvel sem escritura no inventário: como regularizar a herança | imóvel sem escritura inventário | Inventário e herança |
 | 78 | Desempregado precisa continuar pagando pensão? | desempregado tem que pagar pensão | Pensão alimentícia |
 | 79 | Divórcio com filhos menores pode ser feito em cartório? | divórcio em cartório com filhos menores | Divórcio e partilha |
 | 80 | Partilha de bens depois do divórcio: é possível dividir mais tarde? | partilha de bens após divórcio | Divórcio e partilha |
@@ -146,3 +145,4 @@ Nunca editar o HTML dentro de `/blog` à mão.
 - 2026-12-30 · Pensão paga pelos avós: quando a obrigação passa para a família
 - 2026-12-31 · O que faz um advogado de família e quando procurar um
 - 2027-01-01 · Inventário negativo: quando fazer mesmo sem bens a partilhar
+- 2027-01-02 · Imóvel sem escritura no inventário: como regularizar a herança
